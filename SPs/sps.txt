@@ -1,0 +1,195 @@
+-- ================================================
+-- Template generated from Template Explorer using:
+-- Create Procedure (New Menu).SQL
+--
+-- Use the Specify Values for Template Parameters 
+-- command (Ctrl-Shift-M) to fill in the parameter 
+-- values below.
+--
+-- This block of comments will not be included in
+-- the definition of the procedure.
+-- ================================================
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
+-- Author:		<Author,,Name>
+-- Create date: <Create Date,,>
+-- Description:	<Description,,>
+-- =============================================
+ALTER PROCEDURE USP_GET_VENTA_CLIENTE_HISTORIAL -- Add the parameters for the stored procedure here
+	--<@Param1, sysname, @p1> <Datatype_For_Param1, , int> = <Default_Value_For_Param1, , 0>, 
+	--<@Param2, sysname, @p2> <Datatype_For_Param2, , int> = <Default_Value_For_Param2, , 0>
+
+@CLIENTE INT
+
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+
+	SELECT 
+		CLINombre
+		,VENFecha
+		,DVNCantidad
+		,DVNPrecioUnitario
+		,DVNPrecioUnitario
+		,PRONombre
+	FROM 
+		EX_CLIENTE
+		INNER JOIN EX_VENTA ON CLIId = VENCLIId
+		INNER JOIN EX_DETALLE_VENTA ON VENId = DVNVENId
+		INNER JOIN EX_PRODUCTO ON PROId = DVNPROId
+	WHERE CLIId = @CLIENTE
+    -- Insert statements for procedure here
+	
+END
+GO
+
+
+USE [ExamenNeoNet]
+GO
+/****** Object:  StoredProcedure [dbo].[USP_GET_PRODUCTO]    Script Date: 1/7/2026 11:59:01 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
+-- Author:		<Author,,Name>
+-- Create date: <Create Date,,>
+-- Description:	<Description,,>
+-- =============================================
+ALTER PROCEDURE [dbo].[USP_GET_PRODUCTO]	-- Add the parameters for the stored procedure here
+	--<@Param1, sysname, @p1> <Datatype_For_Param1, , int> = <Default_Value_For_Param1, , 0>, 
+	--<@Param2, sysname, @p2> <Datatype_For_Param2, , int> = <Default_Value_For_Param2, , 0>
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+
+    -- Insert statements for procedure here
+	SELECT * FROM EX_PRODUCTO
+END
+
+
+
+USE [ExamenNeoNet]
+GO
+/****** Object:  StoredProcedure [dbo].[USP_GET_VENTA]    Script Date: 1/7/2026 11:59:27 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
+-- Author:		<Author,,Name>
+-- Create date: <Create Date,,>
+-- Description:	<Description,,>
+-- =============================================
+ALTER PROCEDURE [dbo].[USP_GET_VENTA]	-- Add the parameters for the stored procedure here
+	--<@Param1, sysname, @p1> <Datatype_For_Param1, , int> = <Default_Value_For_Param1, , 0>, 
+	--<@Param2, sysname, @p2> <Datatype_For_Param2, , int> = <Default_Value_For_Param2, , 0>
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+
+    -- Insert statements for procedure here
+	SELECT * FROM EX_VENTA
+END
+
+
+USE [ExamenNeoNet]
+GO
+/****** Object:  StoredProcedure [dbo].[USP_SET_SALE]    Script Date: 1/8/2026 8:41:34 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
+-- Author:		<Author,,Name>
+-- Create date: <Create Date,,>
+-- Description:	<Description,,>
+-- =============================================
+ALTER PROCEDURE [dbo].[USP_SET_SALE] -- Add the parameters for the stored procedure here
+	--<@Param1, sysname, @p1> <Datatype_For_Param1, , int> = <Default_Value_For_Param1, , 0>, 
+	--<@Param2, sysname, @p2> <Datatype_For_Param2, , int> = <Default_Value_For_Param2, , 0>
+
+@CLIENTE INT
+,@CANTIDAD INT
+,@PRODUCTO INT
+,@PRECIO DECIMAL(12,4)
+,@MESSAGE VARCHAR(100) NULL OUTPUT
+,@SUCCESS BIT OUTPUT
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+	DECLARE @VENTA INT
+
+    -- Insert statements for procedure here
+	BEGIN TRY
+		BEGIN TRAN
+			IF EXISTS (SELECT 1 FROM EX_PRODUCTO WHERE PROStock < @CANTIDAD AND PROId = @PRODUCTO)
+			BEGIN
+				SET @SUCCESS = 0
+				SET @MESSAGE = 'Stock no disponible'
+				ROLLBACK TRAN
+				RETURN
+			END
+			ELSE
+			BEGIN
+				INSERT INTO EX_VENTA (VENFecha, VENCLIId)
+				VALUES (GETDATE(), @CLIENTE)
+
+				SET @VENTA = SCOPE_IDENTITY()
+
+				INSERT INTO EX_DETALLE_VENTA (DVNVENId, DVNPROId, DVNCantidad, DVNPrecioUnitario)
+				VALUES (@VENTA, @PRODUCTO, @CANTIDAD, @PRECIO)
+
+				UPDATE EX_PRODUCTO SET PROStock = PROStock - @CANTIDAD WHERE PROId = @PRODUCTO
+
+				SET @SUCCESS = 1
+			END
+			
+	COMMIT TRAN
+	END TRY
+
+	BEGIN CATCH
+		SET @SUCCESS = 0
+		SET @MESSAGE = ERROR_MESSAGE()
+	ROLLBACK TRAN
+	END CATCH
+END
+
+
+
+
+USE [ExamenNeoNet]
+GO
+/****** Object:  StoredProcedure [dbo].[USP_GET_CLIENTE]    Script Date: 1/8/2026 8:57:52 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
+-- Author:		<Author,,Name>
+-- Create date: <Create Date,,>
+-- Description:	<Description,,>
+-- =============================================
+ALTER PROCEDURE [dbo].[USP_GET_CLIENTE]	-- Add the parameters for the stored procedure here
+	--<@Param1, sysname, @p1> <Datatype_For_Param1, , int> = <Default_Value_For_Param1, , 0>, 
+	--<@Param2, sysname, @p2> <Datatype_For_Param2, , int> = <Default_Value_For_Param2, , 0>
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+
+    -- Insert statements for procedure here
+	SELECT * FROM EX_CLIENTE
+END

@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jgali\\Downloads\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\controllers\\detalleventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:controllers\\detalleventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\datos\\detalleventadt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:datos\\detalleventadt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\datos\\clientedt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:datos\\clientedt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\datos\\ventadt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:datos\\ventadt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\datos\\productodt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:datos\\productodt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|c:\\users\\jgali\\downloads\\webapplication1\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27639D91-BEF4-4678-AC68-9110EFA554E0}|WebApplication1.csproj|solutionrelative:models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductoController.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Controllers\\ProductoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductoController.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Controllers\\ProductoController.cs",
+              "RelativeToolTip": "Controllers\\ProductoController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T05:20:40.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VentaController.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Controllers\\VentaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VentaController.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Controllers\\VentaController.cs",
+              "RelativeToolTip": "Controllers\\VentaController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvyIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T05:29:49.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VentaDT.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Datos\\VentaDT.cs",
+              "RelativeDocumentMoniker": "Datos\\VentaDT.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Datos\\VentaDT.cs",
+              "RelativeToolTip": "Datos\\VentaDT.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAcwEUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T04:49:00.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "Controllers\\ClienteController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T05:40:52.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DetalleVentaController.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Controllers\\DetalleVentaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DetalleVentaController.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Controllers\\DetalleVentaController.cs*",
+              "RelativeToolTip": "Controllers\\DetalleVentaController.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T05:54:03.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DetalleVentaDT.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Datos\\DetalleVentaDT.cs",
+              "RelativeDocumentMoniker": "Datos\\DetalleVentaDT.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Datos\\DetalleVentaDT.cs",
+              "RelativeToolTip": "Datos\\DetalleVentaDT.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T05:45:49.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClienteDT.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Datos\\ClienteDT.cs",
+              "RelativeDocumentMoniker": "Datos\\ClienteDT.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Datos\\ClienteDT.cs",
+              "RelativeToolTip": "Datos\\ClienteDT.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T04:51:40.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T05:56:31.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T05:56:08.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductoDT.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Datos\\ProductoDT.cs",
+              "RelativeDocumentMoniker": "Datos\\ProductoDT.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Datos\\ProductoDT.cs",
+              "RelativeToolTip": "Datos\\ProductoDT.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T04:39:04.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Models\\Venta.cs",
+              "RelativeDocumentMoniker": "Models\\Venta.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Models\\Venta.cs",
+              "RelativeToolTip": "Models\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T01:24:13.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Models\\Cliente.cs",
+              "RelativeToolTip": "Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T01:23:21.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T05:56:36.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Models\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "Models\\DetalleVenta.cs",
+              "ToolTip": "C:\\Users\\jgali\\Downloads\\WebApplication1\\Models\\DetalleVenta.cs",
+              "RelativeToolTip": "Models\\DetalleVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T04:46:41.997Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
